@@ -1,5 +1,44 @@
 [
   {
+    "id": "aihr-salary-increase-calculator",
+    "source": "aihr",
+    "sourceName": "AIHR",
+    "title": "Who Deserves a Raise? The HR Guide to Salary Increases [+ Free Calculator Template]",
+    "url": "https://www.aihr.com/blog/salary-increase-calculator/",
+    "category": "Articles",
+    "published": "2026-12-02",
+    "collectedAt": "2026-12-03",
+    "status": "pending",
+    "raw": "data/raw/aihr-salary-increase-calculator.md",
+    "chars": 16973
+  },
+  {
+    "id": "aihr-best-hr-course-providers-compared",
+    "source": "aihr",
+    "sourceName": "AIHR",
+    "title": "Best HR Course Providers Compared: AIHR vs. SHRM, HRCI, Coursera, and More",
+    "url": "https://www.aihr.com/blog/best-hr-course-providers-compared/",
+    "category": "Articles",
+    "published": "2026-12-02",
+    "collectedAt": "2026-12-03",
+    "status": "pending",
+    "raw": "data/raw/aihr-best-hr-course-providers-compared.md",
+    "chars": 20304
+  },
+  {
+    "id": "aihr-which-hr-certification-is-most-valuable",
+    "source": "aihr",
+    "sourceName": "AIHR",
+    "title": "Which HR Certification Is Most Valuable? 4 Options for HR Pros",
+    "url": "https://www.aihr.com/blog/which-hr-certification-is-most-valuable/",
+    "category": "Articles",
+    "published": "2026-12-03",
+    "collectedAt": "2026-12-03",
+    "status": "pending",
+    "raw": "data/raw/aihr-which-hr-certification-is-most-valuable.md",
+    "chars": 23325
+  },
+  {
     "id": "aihr-is-an-hrbp-certification-worth-it",
     "source": "aihr",
     "sourceName": "AIHR",
