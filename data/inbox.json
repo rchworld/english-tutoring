@@ -1,5 +1,18 @@
 [
   {
+    "id": "aihr-best-hr-communities",
+    "source": "aihr",
+    "sourceName": "AIHR",
+    "title": "Best HR Communities for Career Growth and Networking",
+    "url": "https://www.aihr.com/blog/best-hr-communities/",
+    "category": "Articles",
+    "published": "2026-12-04",
+    "collectedAt": "2026-12-05",
+    "status": "pending",
+    "raw": "data/raw/aihr-best-hr-communities.md",
+    "chars": 17756
+  },
+  {
     "id": "aihr-salary-increase-calculator",
     "source": "aihr",
     "sourceName": "AIHR",
