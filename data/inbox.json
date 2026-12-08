@@ -1,5 +1,18 @@
 [
   {
+    "id": "aihr-most-respected-hr-certifications",
+    "source": "aihr",
+    "sourceName": "AIHR",
+    "title": "The 12 Most Respected HR Certifications for HR Professionals in 2026",
+    "url": "https://www.aihr.com/blog/most-respected-hr-certifications/",
+    "category": "Articles",
+    "published": "2026-12-07",
+    "collectedAt": "2026-12-08",
+    "status": "pending",
+    "raw": "data/raw/aihr-most-respected-hr-certifications.md",
+    "chars": 22046
+  },
+  {
     "id": "aihr-best-hr-communities",
     "source": "aihr",
     "sourceName": "AIHR",
