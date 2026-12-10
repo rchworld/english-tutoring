@@ -1,5 +1,31 @@
 [
   {
+    "id": "aihr-business-transformation-drivers",
+    "source": "aihr",
+    "sourceName": "AIHR",
+    "title": "Business Transformation Drivers: An HR Leader’s Guide",
+    "url": "https://www.aihr.com/blog/business-transformation-drivers/",
+    "category": "Articles",
+    "published": "2026-12-09",
+    "collectedAt": "2026-12-10",
+    "status": "pending",
+    "raw": "data/raw/aihr-business-transformation-drivers.md",
+    "chars": 19483
+  },
+  {
+    "id": "aihr-best-platforms-for-hr-courses-certificates",
+    "source": "aihr",
+    "sourceName": "AIHR",
+    "title": "The Best Platforms for HR Courses & Certificates in 2027, Compared: AIHR vs. SHRM, HRCI & more",
+    "url": "https://www.aihr.com/blog/best-platforms-for-hr-courses-certificates/",
+    "category": "Articles",
+    "published": "2026-12-09",
+    "collectedAt": "2026-12-10",
+    "status": "pending",
+    "raw": "data/raw/aihr-best-platforms-for-hr-courses-certificates.md",
+    "chars": 17101
+  },
+  {
     "id": "aihr-most-respected-hr-certifications",
     "source": "aihr",
     "sourceName": "AIHR",
