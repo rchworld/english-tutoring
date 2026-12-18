@@ -1,5 +1,31 @@
 [
   {
+    "id": "aihr-best-courses-for-hr-leaders",
+    "source": "aihr",
+    "sourceName": "AIHR",
+    "title": "Best Courses for HR Leaders: 8 Options for Strategy and AI Transformation",
+    "url": "https://www.aihr.com/blog/best-courses-for-hr-leaders/",
+    "category": "Articles",
+    "published": "2026-12-17",
+    "collectedAt": "2026-12-18",
+    "status": "pending",
+    "raw": "data/raw/aihr-best-courses-for-hr-leaders.md",
+    "chars": 22660
+  },
+  {
+    "id": "aihr-innovative-hr-leaders",
+    "source": "aihr",
+    "sourceName": "AIHR",
+    "title": "25 Innovative HR Leaders and Thinkers To Know in 2026",
+    "url": "https://www.aihr.com/blog/innovative-hr-leaders/",
+    "category": "Articles",
+    "published": "2026-12-17",
+    "collectedAt": "2026-12-18",
+    "status": "pending",
+    "raw": "data/raw/aihr-innovative-hr-leaders.md",
+    "chars": 23751
+  },
+  {
     "id": "aihr-best-online-hr-certificate-programs",
     "source": "aihr",
     "sourceName": "AIHR",
